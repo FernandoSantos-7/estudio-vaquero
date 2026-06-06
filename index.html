@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Estudio Contable | Martín M. Vaquero</title>
+    <meta name="description" content="Tranquilidad fiscal y contable para tu negocio. Asesoramiento a medida en Canning y zona sur.">
+    <meta property="og:title" content="Estudio Contable | Martín M. Vaquero">
+    <meta property="og:description" content="Especialistas en liquidación de impuestos, monotributo y asesoramiento a pymes.">
+    <meta property="og:image" content="https://tu-futuro-link.github.io/fondo.jpg">
+    <meta property="og:type" content="website">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary-dark: #0f172a; 
+            --gold: #d4af37; 
+            --gold-hover: #b5952f;
+            --text-light: #f8fafc;
+            --text-gray: #cbd5e1;
+            --bg-cards: #1e293b;
+            --bg-darker: #0b1120;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        html { scroll-behavior: smooth; }
+        body { background-color: var(--primary-dark); color: var(--text-light); }
+
+        /* Navegación */
+        nav {
+            position: fixed; width: 100%; top: 0; z-index: 1000;
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 1.5rem 5%; background: rgba(15, 23, 42, 0.95); backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+        }
+        nav h2 { color: var(--gold); font-size: 1.5rem; letter-spacing: 1px; }
+        .nav-links a { color: var(--text-light); text-decoration: none; margin-left: 2rem; font-weight: 600; transition: color 0.3s; }
+        .nav-links a:hover { color: var(--gold); }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            background-image: linear-gradient(to right, rgba(15, 23, 42, 0.95) 0%, rgba(15, 23, 42, 0.8) 50%, rgba(15, 23, 42, 0.4) 100%), url('fondo.jpg');
+            background-size: cover; background-position: center top;
+            display: flex; align-items: center; padding: 0 5%;
+        }
+        .hero-content { max-width: 650px; margin-top: 50px; }
+        .hero-tag { display: inline-block; padding: 5px 15px; background-color: rgba(212, 175, 55, 0.1); border: 1px solid var(--gold); color: var(--gold); border-radius: 20px; font-size: 0.9rem; margin-bottom: 1.5rem; letter-spacing: 1px; }
+        .hero h1 { font-size: 3.5rem; line-height: 1.1; margin-bottom: 1.5rem; color: var(--text-light); }
+        .hero h1 span { color: var(--gold); }
+        .hero p { font-size: 1.2rem; color: var(--text-gray); margin-bottom: 2.5rem; line-height: 1.6; }
+
+        .hero-buttons { display: flex; gap: 20px; margin-bottom: 2.5rem; flex-wrap: wrap; }
+        .btn-gold { background-color: var(--gold); color: var(--primary-dark); padding: 13px 35px; text-decoration: none; font-weight: bold; border-radius: 5px; font-size: 1.1rem; transition: all 0.3s ease; text-transform: uppercase; letter-spacing: 1px; }
+        .btn-gold:hover { background-color: var(--gold-hover); transform: translateY(-3px); box-shadow: 0 10px 20px rgba(212, 175, 55, 0.2); }
+        .btn-outline { border: 2px solid var(--gold); color: var(--gold); padding: 13px 35px; text-decoration: none; font-weight: bold; border-radius: 5px; font-size: 1.1rem; transition: all 0.3s ease; text-transform: uppercase; background: rgba(212, 175, 55, 0.05); }
+        .btn-outline:hover { background-color: rgba(212, 175, 55, 0.15); transform: translateY(-3px); }
+
+        .hero-trust { display: flex; gap: 25px; color: var(--text-gray); font-size: 0.95rem; flex-wrap: wrap; }
+        .hero-trust span { display: flex; align-items: center; gap: 8px; }
+        .hero-trust i { color: var(--gold); font-size: 1.1rem; }
+
+        /* Banner de Seguridad */
+        .security-banner { background-color: var(--gold); color: var(--primary-dark); text-align: center; padding: 15px 5%; font-weight: 600; font-size: 1rem; display: flex; justify-content: center; align-items: center; gap: 10px; }
+        
+        /* Secciones Generales */
+        .section-container { padding: 6rem 5%; text-align: center; }
+        .bg-darker { background-color: var(--bg-darker); }
+        .section-title { font-size: 2.5rem; margin-bottom: 1rem; color: var(--text-light); }
+        .section-title span { color: var(--gold); }
+        .section-subtitle { color: var(--text-gray); margin-bottom: 4rem; font-size: 1.1rem; }
+
+        /* Servicios Grid */
+        .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; max-width: 1200px; margin: 0 auto; }
+        .service-card { background-color: var(--bg-cards); padding: 3rem 2rem; border-radius: 10px; border-top: 4px solid var(--gold); transition: transform 0.3s; text-align: left; }
+        .service-card:hover { transform: translateY(-10px); }
+        .service-card i { font-size: 2.5rem; color: var(--gold); margin-bottom: 1.5rem; }
+        .service-card h3 { font-size: 1.4rem; margin-bottom: 1rem; }
+        .service-card p { color: var(--text-gray); line-height: 1.6; }
+
+        /* Accesos Rápidos */
+        .quick-links-section { padding: 4rem 5%; text-align: center; background-color: var(--primary-dark); border-top: 1px solid rgba(255,255,255,0.05); }
+        .quick-links-container { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; margin-top: 2rem; max-width: 1000px; margin-left: auto; margin-right: auto; }
+        .btn-portal { background-color: var(--bg-cards); border: 1px solid var(--gold); color: var(--text-light); padding: 15px 30px; border-radius: 8px; text-decoration: none; font-weight: bold; display: flex; align-items: center; gap: 10px; transition: all 0.3s ease; }
+        .btn-portal i { color: var(--gold); font-size: 1.2rem; }
+        .btn-portal:hover { background-color: rgba(212, 175, 55, 0.1); transform: translateY(-3px); box-shadow: 0 5px 15px rgba(212, 175, 55, 0.15); color: var(--gold); }
+
+        /* Carrusel de Testimonios */
+        .testimonials-wrapper { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 30px; padding-bottom: 20px; max-width: 1200px; margin: 0 auto; }
+        .testimonials-wrapper::-webkit-scrollbar { height: 8px; }
+        .testimonials-wrapper::-webkit-scrollbar-track { background: var(--primary-dark); border-radius: 10px; }
+        .testimonials-wrapper::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 10px; }
+        
+        .testimonial-card { min-width: 350px; background-color: var(--bg-cards); padding: 2.5rem; border-radius: 10px; scroll-snap-align: start; text-align: left; border-left: 4px solid var(--gold); }
+        .stars { color: var(--gold); margin-bottom: 15px; font-size: 1.2rem; }
+        .testimonial-text { color: var(--text-gray); font-style: italic; margin-bottom: 20px; line-height: 1.6; }
+        .client-name { font-weight: bold; color: var(--text-light); }
+        .client-biz { font-size: 0.85rem; color: var(--gold); }
+
+        /* Acordeón de Preguntas Frecuentes (FAQ) */
+        .faq-container { max-width: 800px; margin: 0 auto; text-align: left; }
+        details { background-color: var(--bg-cards); margin-bottom: 15px; border-radius: 8px; overflow: hidden; }
+        summary { padding: 20px; font-size: 1.1rem; font-weight: bold; cursor: pointer; display: flex; justify-content: space-between; align-items: center; color: var(--text-light); }
+        summary::-webkit-details-marker { display: none; }
+        summary:after { content: '\f078'; font-family: 'Font Awesome 6 Free'; font-weight: 900; color: var(--gold); transition: transform 0.3s; }
+        details[open] summary:after { transform: rotate(180deg); }
+        .faq-content { padding: 0 20px 20px 20px; color: var(--text-gray); line-height: 1.6; border-top: 1px solid rgba(255,255,255,0.05); margin-top: 10px; padding-top: 15px; }
+
+        /* Footer y WhatsApp */
+        footer { padding: 2rem 5%; text-align: center; background-color: var(--primary-dark); border-top: 1px solid rgba(255,255,255,0.05); }
+        footer p { color: var(--text-gray); font-size: 0.9rem; margin-bottom: 5px; }
+        .developer-link { color: var(--gold); text-decoration: none; font-weight: bold; transition: opacity 0.3s; }
+        .developer-link:hover { opacity: 0.8; }
+        
+        .whatsapp-float { position: fixed; width: 60px; height: 60px; bottom: 30px; right: 30px; background-color: #25d366; color: #FFF; border-radius: 50px; text-align: center; box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4); z-index: 1000; display: flex; align-items: center; justify-content: center; transition: transform 0.3s; }
+        .whatsapp-float:hover { transform: scale(1.1); }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5rem; }
+            .testimonial-card { min-width: 280px; }
+            .nav-links { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <h2>MARTÍN M. VAQUERO</h2>
+        <div class="nav-links">
+            <a href="#inicio">Inicio</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#testimonios">Clientes</a>
+            <a href="#faq">FAQ</a>
+        </div>
+    </nav>
+
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <div class="hero-tag">CONTADOR PÚBLICO</div>
+            <h1>Tranquilidad fiscal para <span>hacer crecer tu negocio</span></h1>
+            <p>Dejá los números, liquidaciones y trámites de AFIP en manos de un profesional. Soluciones contables ágiles y transparentes para monotributistas y empresas.</p>
+            
+            <div class="hero-buttons">
+                <a href="https://wa.me/5491161262801?text=Hola%20Martín,%20vengo%20desde%20tu%20web%20y%20necesito%20asesoramiento%20contable." class="btn-gold" target="_blank">Consultar ahora</a>
+                <a href="#servicios" class="btn-outline">Ver servicios</a>
+            </div>
+
+            <div class="hero-trust">
+                <span><i class="fa-solid fa-circle-check"></i> Trámites 100% Online</span>
+                <span><i class="fa-solid fa-circle-check"></i> Atención en Canning y zona sur</span>
+                <span><i class="fa-solid fa-circle-check"></i> Asesoramiento a Pymes</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Banner de Confidencialidad -->
+    <div class="security-banner">
+        <i class="fa-solid fa-shield-halved"></i>
+        Documentación resguardada bajo estrictos estándares de seguridad y confidencialidad.
+    </div>
+
+    <!-- Servicios -->
+    <section id="servicios" class="section-container bg-darker">
+        <h2 class="section-title">Nuestros <span>Servicios</span></h2>
+        <p class="section-subtitle">Atención personalizada adaptada a la realidad de tu emprendimiento.</p>
+        
+        <div class="services-grid">
+            <div class="service-card">
+                <i class="fa-solid fa-file-invoice-dollar"></i>
+                <h3>Gestión de Monotributo</h3>
+                <p>Altas, bajas, recategorizaciones y facturación. Mantené tu situación regularizada frente a AFIP sin dolores de cabeza.</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-scale-balanced"></i>
+                <h3>Liquidación de Impuestos</h3>
+                <p>Liquidación mensual y anual de IVA, Ingresos Brutos, Ganancias y Bienes Personales. Cero multas, cero estrés.</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-chart-line"></i>
+                <h3>Asesoramiento a Pymes</h3>
+                <p>Planificación fiscal. Te ayudamos a optimizar tus recursos y cumplir con todas las obligaciones tributarias.</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-chart-pie"></i>
+                <h3>Asesoramiento Financiero</h3>
+                <p>Análisis de inversiones, tratamiento impositivo de dividendos y asesoría para proteger tu capital contra la inflación.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- NUEVO: Accesos Rápidos -->
+    <section class="quick-links-section">
+        <h2 class="section-title">Accesos <span>Rápidos</span></h2>
+        <p class="section-subtitle">Ingresá directamente a los portales oficiales para tus gestiones.</p>
+        
+        <div class="quick-links-container">
+            <a href="https://www.afip.gob.ar/" class="btn-portal" target="_blank">
+                <i class="fa-solid fa-building-columns"></i> Portal ARCA (ex AFIP)
+            </a>
+            <a href="https://www.arba.gov.ar/" class="btn-portal" target="_blank">
+                <i class="fa-solid fa-map-location-dot"></i> ARBA (Provincia)
+            </a>
+            <a href="https://www.agip.gob.ar/" class="btn-portal" target="_blank">
+                <i class="fa-solid fa-city"></i> AGIP (CABA)
+            </a>
+        </div>
+    </section>
+
+    <!-- Testimonios -->
+    <section id="testimonios" class="section-container bg-darker">
+        <h2 class="section-title">Casos de <span>Éxito</span></h2>
+        <p class="section-subtitle">Lo que dicen los emprendedores que ya confían en nosotros.</p>
+        
+        <div class="testimonials-wrapper">
+            <div class="testimonial-card">
+                <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                <p class="testimonial-text">"Martín me solucionó un desastre que tenía con las recategorizaciones de AFIP. Explica todo claro y siempre responde rápido por WhatsApp. Un genio."</p>
+                <p class="client-name">Fernando S.</p>
+                <p class="client-biz">Desarrollador Freelance</p>
+            </div>
+            <div class="testimonial-card">
+                <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                <p class="testimonial-text">"Delegamos la liquidación de sueldos y los impuestos de nuestro local en Canning. Nos dio una tranquilidad enorme para poder enfocarnos en vender."</p>
+                <p class="client-name">Valeria M.</p>
+                <p class="client-biz">Dueña de Local Comercial</p>
+            </div>
+            <div class="testimonial-card">
+                <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                <p class="testimonial-text">"Excelente profesional. Me asesoró con mis inversiones y me ayudó a estructurar impositivamente mi portfolio. 100% recomendado."</p>
+                <p class="client-name">Diego R.</p>
+                <p class="client-biz">Inversor Particular</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Preguntas Frecuentes -->
+    <section id="faq" class="section-container">
+        <h2 class="section-title">Preguntas <span>Frecuentes</span></h2>
+        <p class="section-subtitle">Resolvemos tus dudas más comunes al instante.</p>
+        
+        <div class="faq-container">
+            <details>
+                <summary>¿Qué necesito para darme de alta en el Monotributo?</summary>
+                <div class="faq-content">Solo necesitás tu DNI, número de CUIL y contar con clave fiscal de AFIP nivel 3. Nosotros nos encargamos de guiarte paso a paso para generar la clave si no la tenés, y realizamos el trámite de alta de forma 100% digital.</div>
+            </details>
+            <details>
+                <summary>¿Cómo es el proceso de recategorización?</summary>
+                <div class="faq-content">La recategorización de AFIP se realiza dos veces al año (Enero y Julio). Nosotros evaluamos tu facturación anual, gastos de alquiler y energía eléctrica para ubicarte en la categoría exacta, evitando multas o pagos excesivos.</div>
+            </details>
+            <details>
+                <summary>¿Atienden a clientes de otras zonas fuera de Canning?</summary>
+                <div class="faq-content">¡Sí! Aunque nuestra sede está en la zona sur, nuestro esquema de trabajo es completamente online. Atendemos a emprendedores y empresas de todo el país mediante reuniones virtuales y gestión remota de documentación.</div>
+            </details>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Estudio Contable Martín M. Vaquero. Todos los derechos reservados.</p>
+        <p style="font-size: 0.8rem; opacity: 0.7; margin-top: 10px;">
+            Desarrollado por <a href="https://wa.me/5491154229565?text=Hola%20Fernando,%20vi%20la%20página%20del%20Estudio%20Contable%20y%20quiero%20hacerte%20una%20consulta%20por%20una%20web." class="developer-link" target="_blank">Fernando Santos</a>
+        </p>
+    </footer>
+
+    <!-- WhatsApp Flotante (Botón de Martín) -->
+    <a href="https://wa.me/5491161262801?text=Hola%20Martín,%20vengo%20desde%20tu%20web%20y%20necesito%20asesoramiento%20contable." class="whatsapp-float" target="_blank">
+        <i class="fa-brands fa-whatsapp" style="font-size: 35px;"></i>
+    </a>
+
+</body>
+</html>
